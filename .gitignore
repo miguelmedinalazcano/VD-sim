@@ -1,0 +1,26 @@
+# ── Private data (never committed) ───────────────────────────────
+private/           # proprietary or team-specific car data / configs
+*.secret
+.claude/settings.local.json
+
+# ── Unreal Engine build artifacts (regenerated; not content) ─────
+stages/05_unreal/**/Binaries/
+stages/05_unreal/**/Intermediate/
+stages/05_unreal/**/Saved/
+stages/05_unreal/**/DerivedDataCache/
+stages/05_unreal/**/.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+
+# ── Python / env ─────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+
+# ── OS ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

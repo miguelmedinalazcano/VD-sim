@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "name": "Generic Formula Student (representative)",
+    "class": "FS",
+    "source": "Typical public values for an electric Formula Student car (80 kW rule cap). Not any team's data.",
+    "units": "SI (kg, m, s, rad, N). ISO 8855 axes."
+  },
+  "m": 280, "wf": 0.46,
+  "L": 1.55, "tf": 1.22, "tr": 1.18,
+  "h_cg": 0.29, "h_sprung": 0.31, "Rw": 0.23,
+  "Ix": 30, "Iy": 90, "Iz": 110,
+  "hRC_f": 0.030, "hRC_r": 0.050,
+  "Kphi_f": 20000, "Kphi_r": 18000, "Ktheta": 30000, "Kheave": 150000,
+  "Cphi": 1500, "Ctheta": 2000, "Cheave": 2500,
+  "B": 11.0, "C": 1.35, "D": 1.50, "E": 0.97,
+  "rho": 1.20, "CdA": 1.20, "ClA": 3.00, "aerobal": 0.45,
+  "Pmax": 80000, "mu_long": 1.45,
+  "maneuver": { "v0": 16.7, "steer": 0.06 }
+}

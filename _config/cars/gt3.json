@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "name": "Generic GT3 (representative)",
+    "class": "GT3",
+    "source": "Typical public values for a GT3-class car. Not any manufacturer's data.",
+    "units": "SI (kg, m, s, rad, N). ISO 8855 axes."
+  },
+  "m": 1350, "wf": 0.46,
+  "L": 2.65, "tf": 1.68, "tr": 1.65,
+  "h_cg": 0.42, "h_sprung": 0.44, "Rw": 0.34,
+  "Ix": 450, "Iy": 2000, "Iz": 2200,
+  "hRC_f": 0.040, "hRC_r": 0.080,
+  "Kphi_f": 110000, "Kphi_r": 90000, "Ktheta": 400000, "Kheave": 900000,
+  "Cphi": 9000, "Ctheta": 15000, "Cheave": 20000,
+  "B": 10.0, "C": 1.40, "D": 1.45, "E": 0.97,
+  "rho": 1.20, "CdA": 0.85, "ClA": 2.60, "aerobal": 0.42,
+  "Pmax": 420000, "mu_long": 1.40,
+  "maneuver": { "v0": 41.7, "steer": 0.025 }
+}

@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "name": "Generic F1 (representative)",
+    "class": "F1",
+    "source": "Public-domain order-of-magnitude values for a 2024-class F1 car. Not any team's data.",
+    "units": "SI (kg, m, s, rad, N). ISO 8855 axes."
+  },
+  "m": 798, "wf": 0.46,
+  "L": 3.60, "tf": 1.60, "tr": 1.55,
+  "h_cg": 0.28, "h_sprung": 0.30, "Rw": 0.36,
+  "Ix": 112, "Iy": 1000, "Iz": 1000,
+  "hRC_f": 0.050, "hRC_r": 0.080,
+  "Kphi_f": 120000, "Kphi_r": 120000, "Ktheta": 300000, "Kheave": 3000000,
+  "Cphi": 8000, "Ctheta": 10000, "Cheave": 25000,
+  "B": 10.0, "C": 1.40, "D": 1.70, "E": 0.97,
+  "rho": 1.20, "CdA": 1.30, "ClA": 5.00, "aerobal": 0.46,
+  "Pmax": 735000, "mu_long": 1.60,
+  "maneuver": { "v0": 50.0, "steer": 0.035 }
+}

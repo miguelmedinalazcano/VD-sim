@@ -1,0 +1,15 @@
+{
+  "_provenance": {
+    "tool": "MATLAB R2025a, ode45 (RelTol 1e-6, AbsTol 1e-8, MaxStep 0.01)",
+    "date": "2026-10-07",
+    "car": "_config/cars/f1.json",
+    "maneuver": "step-steer, v0 = 50 m/s, steer step 0.035 rad at t = 0.5 s, OPEN-LOOP throttle 0.15, t_end = 4 s",
+    "note": "Reference for the Python parity test. Steady state = mean of the last 0.5 s."
+  },
+  "ay_ss_g": 2.36,
+  "r_ss_degs": 28.2,
+  "beta_ss_deg": -1.56,
+  "roll_grad_degpg": 0.394,
+  "t_yaw90": 0.068,
+  "v_end_kmh": 168.2
+}
